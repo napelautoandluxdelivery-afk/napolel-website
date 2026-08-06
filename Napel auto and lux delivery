@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napel Auto & Lux Delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h2>🚘 Napel Auto & Lux Delivery</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#delivery">Delivery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <h1>Luxury Cars With Fast Worldwide Delivery</h1>
+
+        <p>
+            Browse premium vehicles from trusted sellers.
+            Ask questions before making payment and get
+            professional assistance from our team.
+        </p>
+
+        <a href="#cars" class="btn">
+            Browse Cars
+        </a>
+
+    </div>
+
+</section>
+
+<section id="cars">
+
+<h2 class="title">Featured Vehicles</h2>
+
+<div class="cars">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900"
+alt="Mercedes">
+
+<h3>Mercedes-Benz S-Class</h3>
+
+<p class="price">$42,500</p>
+
+<p>
+Luxury sedan with premium interior,
+automatic transmission and low mileage.
+</p>
+
+<button onclick="askCar('Mercedes-Benz S-Class')">
+Ask About This Car
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900"
+alt="Toyota">
+
+<h3>Toyota Land Cruiser</h3>
+
+<p class="price">$58,000</p>
+
+<p>
+Excellent condition,
+4WD,
+ideal for family and adventure.
+</p>
+
+<button onclick="askCar('Toyota Land Cruiser')">
+Ask About This Car
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900"
+alt="Lexus">
+
+<h3>Lexus RX 350</h3>
+
+<p class="price">$27,900</p>
+
+<p>
+Clean interior,
+fuel efficient,
+ready for immediate delivery.
+</p>
+
+<button onclick="askCar('Lexus RX 350')">
+Ask About This Car
+</button>
+
+</div>
+
+</div>
+
+</section>
